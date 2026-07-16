@@ -1,0 +1,251 @@
+﻿id_produto,produto,categoria,fornecedor,quantidade,preco_unitario,valor_estoque,data_entrada,ultima_venda,dias_sem_venda,status,cidade,estado
+211,Servidor Dell PowerEdge,Infraestrutura,Western Digital,209,42000.0,8778000.0,2025-08-27,2025-11-19,239,Excesso,Rio de Janeiro,RJ
+38,Servidor Dell PowerEdge,Infraestrutura,Western Digital,186,42000.0,7812000.0,2026-04-30,2026-07-01,15,Excesso,Brasília,DF
+103,Servidor Dell PowerEdge,Infraestrutura,Intelbras,125,42000.0,5250000.0,2025-08-13,2025-10-21,268,Excesso,Belo Horizonte,MG
+66,Servidor Dell PowerEdge,Infraestrutura,Kingston,111,42000.0,4662000.0,2025-05-11,2025-05-21,421,Excesso,Recife,PE
+203,Servidor Dell PowerEdge,Infraestrutura,Cisco,100,42000.0,4200000.0,2026-04-10,2026-07-13,3,Normal,Porto Alegre,RS
+141,MacBook Pro M4,Notebook,Epson,246,14500.0,3567000.0,2025-04-12,2025-12-10,218,Excesso,Curitiba,PR
+130,MacBook Pro M4,Notebook,Seagate,244,14500.0,3538000.0,2025-07-09,2025-08-27,323,Excesso,Curitiba,PR
+185,MacBook Air M3,Notebook,Epson,242,9500.0,2299000.0,2025-12-20,2026-05-19,58,Excesso,Recife,PE
+184,MacBook Air M3,Notebook,HP,231,9500.0,2194500.0,2025-10-22,2026-04-13,94,Excesso,Porto Alegre,RS
+35,MacBook Pro M4,Notebook,Dell,142,14500.0,2059000.0,2025-08-24,2026-01-21,176,Excesso,Curitiba,PR
+30,MacBook Air M3,Notebook,Western Digital,209,9500.0,1985500.0,2025-03-12,2025-11-17,241,Excesso,Porto Alegre,RS
+49,MacBook Pro M4,Notebook,HP,123,14500.0,1783500.0,2026-05-30,2027-01-20,-188,Excesso,Porto Alegre,RS
+205,MacBook Air M3,Notebook,Dell,158,9500.0,1501000.0,2026-02-22,2026-10-20,-96,Excesso,Recife,PE
+53,Switch Cisco 24 Portas,Infraestrutura,Apple,240,5200.0,1248000.0,2025-09-25,2025-11-16,242,Excesso,Salvador,BA
+200,Switch Cisco 24 Portas,Infraestrutura,Epson,235,5200.0,1222000.0,2025-08-15,2026-01-27,170,Excesso,São Paulo,SP
+25,Notebook HP ProBook,Notebook,TP-Link,249,4800.0,1195200.0,2026-05-28,2026-12-09,-146,Excesso,Rio de Janeiro,RJ
+234,Notebook Lenovo ThinkPad,Notebook,Lenovo,223,5200.0,1159600.0,2025-05-27,2025-10-18,271,Excesso,Belo Horizonte,MG
+5,Switch Cisco 24 Portas,Infraestrutura,Seagate,208,5200.0,1081600.0,2025-01-07,2025-07-20,361,Excesso,Rio de Janeiro,RJ
+44,Notebook Dell Inspiron,Notebook,Intelbras,238,4500.0,1071000.0,2025-08-31,2025-10-12,277,Excesso,Belo Horizonte,MG
+26,Notebook HP ProBook,Notebook,HP,216,4800.0,1036800.0,2026-06-04,2026-11-06,-113,Excesso,Curitiba,PR
+89,MacBook Air M3,Notebook,Intelbras,107,9500.0,1016500.0,2025-07-19,2026-01-18,179,Excesso,Belo Horizonte,MG
+75,Notebook Dell Inspiron,Notebook,Samsung,225,4500.0,1012500.0,2025-09-25,2025-11-09,249,Excesso,Goiânia,GO
+22,MacBook Air M3,Notebook,TP-Link,98,9500.0,931000.0,2026-04-25,2026-09-07,-53,Normal,Recife,PE
+104,MacBook Air M3,Notebook,MikroTik,87,9500.0,826500.0,2026-02-19,2026-08-23,-38,Normal,Rio de Janeiro,RJ
+23,Notebook Dell Inspiron,Notebook,Western Digital,175,4500.0,787500.0,2026-07-04,2027-01-12,-180,Excesso,Recife,PE
+4,MacBook Pro M4,Notebook,Intelbras,51,14500.0,739500.0,2026-07-13,2026-10-28,-104,Normal,Curitiba,PR
+152,Notebook HP ProBook,Notebook,Intelbras,148,4800.0,710400.0,2025-02-11,2025-08-25,325,Excesso,Rio de Janeiro,RJ
+194,Switch Cisco 24 Portas,Infraestrutura,MikroTik,136,5200.0,707200.0,2026-05-29,2027-01-17,-185,Excesso,Recife,PE
+231,Notebook HP ProBook,Notebook,MikroTik,147,4800.0,705600.0,2025-08-20,2026-03-14,124,Excesso,Belo Horizonte,MG
+76,Notebook Dell Inspiron,Notebook,Cisco,153,4500.0,688500.0,2026-03-21,2026-06-17,29,Excesso,Salvador,BA
+164,Monitor Dell UltraSharp,Monitor,Cisco,239,2800.0,669200.0,2025-10-26,2026-03-05,133,Excesso,Recife,PE
+190,Monitor Samsung Odyssey,Monitor,Logitech,206,3200.0,659200.0,2025-12-27,2026-02-21,145,Excesso,Curitiba,PR
+195,Monitor Dell UltraSharp,Monitor,Seagate,234,2800.0,655200.0,2026-05-09,2027-01-11,-179,Excesso,Recife,PE
+202,Notebook HP ProBook,Notebook,Ubiquiti,127,4800.0,609600.0,2025-04-29,2025-05-23,419,Excesso,Curitiba,PR
+147,Monitor Dell UltraSharp,Monitor,HP,212,2800.0,593600.0,2025-05-26,2025-06-13,398,Excesso,Fortaleza,CE
+218,Notebook Dell Inspiron,Notebook,Intelbras,123,4500.0,553500.0,2026-02-16,2026-06-05,41,Excesso,São Paulo,SP
+73,Notebook Lenovo ThinkPad,Notebook,Western Digital,103,5200.0,535600.0,2025-12-03,2026-02-12,154,Excesso,São Paulo,SP
+55,Notebook Dell Inspiron,Notebook,Apple,118,4500.0,531000.0,2025-04-13,2025-05-01,441,Excesso,Porto Alegre,RS
+235,Monitor Samsung Odyssey,Monitor,Apple,163,3200.0,521600.0,2025-02-01,2025-02-24,507,Excesso,Porto Alegre,RS
+233,Monitor Dell UltraSharp,Monitor,Kingston,180,2800.0,504000.0,2025-11-13,2026-07-06,10,Excesso,Salvador,BA
+16,Notebook HP ProBook,Notebook,Ubiquiti,103,4800.0,494400.0,2025-10-02,2025-10-18,271,Excesso,Curitiba,PR
+189,HP LaserJet,Impressoras,Western Digital,234,2100.0,491400.0,2026-05-24,2026-12-23,-160,Excesso,Recife,PE
+142,Monitor Dell UltraSharp,Monitor,HP,170,2800.0,476000.0,2025-03-25,2025-05-04,438,Excesso,Curitiba,PR
+245,Monitor Samsung Odyssey,Monitor,MikroTik,144,3200.0,460800.0,2025-12-29,2026-01-16,181,Excesso,Belo Horizonte,MG
+154,Epson EcoTank,Impressoras,Cisco,249,1850.0,460650.0,2025-04-04,2025-08-02,348,Excesso,Salvador,BA
+183,Monitor Dell UltraSharp,Monitor,Epson,164,2800.0,459200.0,2025-09-18,2026-01-13,184,Excesso,Recife,PE
+197,Epson EcoTank,Impressoras,Dell,248,1850.0,458800.0,2026-01-10,2026-02-02,164,Excesso,Belo Horizonte,MG
+180,Notebook HP ProBook,Notebook,Apple,92,4800.0,441600.0,2026-01-19,2026-05-09,68,Normal,Rio de Janeiro,RJ
+116,HP LaserJet,Impressoras,Cisco,204,2100.0,428400.0,2025-02-12,2025-05-11,431,Excesso,Porto Alegre,RS
+110,HP LaserJet,Impressoras,Apple,200,2100.0,420000.0,2025-02-11,2025-08-23,327,Excesso,Fortaleza,CE
+166,Monitor Samsung Odyssey,Monitor,Samsung,131,3200.0,419200.0,2025-05-20,2025-12-27,201,Excesso,São Paulo,SP
+228,Epson EcoTank,Impressoras,Logitech,223,1850.0,412550.0,2025-02-22,2025-10-27,262,Excesso,Recife,PE
+168,Epson EcoTank,Impressoras,Intelbras,215,1850.0,397750.0,2026-05-17,2026-12-24,-161,Excesso,Rio de Janeiro,RJ
+94,Epson EcoTank,Impressoras,Seagate,213,1850.0,394050.0,2026-04-02,2026-11-17,-124,Excesso,Rio de Janeiro,RJ
+62,Epson EcoTank,Impressoras,Kingston,213,1850.0,394050.0,2025-10-11,2025-10-22,267,Excesso,Fortaleza,CE
+126,Monitor Samsung Odyssey,Monitor,Lenovo,122,3200.0,390400.0,2026-05-18,2026-09-09,-55,Excesso,Fortaleza,CE
+226,Epson EcoTank,Impressoras,Logitech,208,1850.0,384800.0,2025-05-14,2025-10-03,286,Excesso,Fortaleza,CE
+33,HP LaserJet,Impressoras,Intelbras,183,2100.0,384300.0,2025-11-16,2026-02-26,140,Excesso,Salvador,BA
+15,HP LaserJet,Impressoras,Apple,176,2100.0,369600.0,2025-11-29,2026-07-02,14,Excesso,Fortaleza,CE
+220,Notebook Lenovo ThinkPad,Notebook,TP-Link,71,5200.0,369200.0,2025-11-29,2026-03-06,132,Normal,Goiânia,GO
+237,Epson EcoTank,Impressoras,HP,199,1850.0,368150.0,2025-03-28,2025-11-09,249,Excesso,Fortaleza,CE
+2,HP LaserJet,Impressoras,Cisco,174,2100.0,365400.0,2026-07-13,2026-08-04,-19,Excesso,Goiânia,GO
+160,Notebook Lenovo ThinkPad,Notebook,Intelbras,69,5200.0,358800.0,2025-05-15,2026-01-07,190,Normal,Recife,PE
+84,Notebook HP ProBook,Notebook,Logitech,74,4800.0,355200.0,2025-08-04,2025-11-22,236,Normal,Goiânia,GO
+209,HP LaserJet,Impressoras,Apple,165,2100.0,346500.0,2025-01-22,2025-02-03,528,Excesso,Salvador,BA
+215,Monitor Samsung Odyssey,Monitor,Intelbras,108,3200.0,345600.0,2026-06-23,2026-07-22,-6,Excesso,São Paulo,SP
+83,HP LaserJet,Impressoras,MikroTik,158,2100.0,331800.0,2025-11-05,2026-02-16,150,Excesso,Porto Alegre,RS
+69,Monitor LG 27,Monitor,Seagate,226,1400.0,316400.0,2026-02-27,2026-03-05,133,Excesso,Rio de Janeiro,RJ
+50,MacBook Pro M4,Notebook,Lenovo,21,14500.0,304500.0,2025-07-10,2025-07-27,354,Normal,Goiânia,GO
+112,HP LaserJet,Impressoras,Western Digital,145,2100.0,304500.0,2025-08-12,2025-12-09,219,Excesso,Recife,PE
+159,Monitor Samsung Odyssey,Monitor,Western Digital,93,3200.0,297600.0,2026-05-26,2026-11-02,-109,Normal,Brasília,DF
+80,Epson EcoTank,Impressoras,Seagate,160,1850.0,296000.0,2025-11-18,2026-05-06,71,Excesso,São Paulo,SP
+65,HP LaserJet,Impressoras,Logitech,140,2100.0,294000.0,2025-02-06,2025-09-07,312,Excesso,Salvador,BA
+64,Epson EcoTank,Impressoras,Ubiquiti,144,1850.0,266400.0,2025-01-10,2025-02-07,524,Excesso,São Paulo,SP
+214,Monitor Samsung Odyssey,Monitor,Dell,83,3200.0,265600.0,2025-01-17,2025-03-02,501,Normal,Recife,PE
+36,Notebook Dell Inspiron,Notebook,MikroTik,59,4500.0,265500.0,2025-03-11,2025-10-28,261,Normal,Fortaleza,CE
+67,Notebook HP ProBook,Notebook,Kingston,54,4800.0,259200.0,2025-09-13,2026-03-02,136,Normal,São Paulo,SP
+232,Access Point Ubiquiti,Infraestrutura,Dell,158,1600.0,252800.0,2025-01-27,2025-07-01,380,Excesso,Recife,PE
+72,Monitor Dell UltraSharp,Monitor,Apple,90,2800.0,252000.0,2025-11-09,2026-06-07,39,Normal,Curitiba,PR
+241,Epson EcoTank,Impressoras,Cisco,135,1850.0,249750.0,2025-11-12,2025-11-23,235,Excesso,Curitiba,PR
+179,Monitor Samsung Odyssey,Monitor,Western Digital,77,3200.0,246400.0,2025-01-30,2025-02-10,521,Normal,Salvador,BA
+93,Access Point Ubiquiti,Infraestrutura,Logitech,153,1600.0,244800.0,2025-11-21,2026-07-22,-6,Excesso,Brasília,DF
+61,Epson EcoTank,Impressoras,Lenovo,130,1850.0,240500.0,2026-05-16,2026-07-19,-3,Excesso,Fortaleza,CE
+213,Monitor LG 27,Monitor,Kingston,170,1400.0,238000.0,2025-01-27,2025-03-01,502,Excesso,Fortaleza,CE
+7,MacBook Air M3,Notebook,Logitech,25,9500.0,237500.0,2026-01-03,2026-08-07,-22,Normal,Salvador,BA
+31,Monitor LG 27,Monitor,HP,169,1400.0,236600.0,2026-05-02,2026-12-30,-167,Excesso,Porto Alegre,RS
+246,HP LaserJet,Impressoras,MikroTik,112,2100.0,235200.0,2025-01-20,2025-05-17,425,Excesso,São Paulo,SP
+178,HP LaserJet,Impressoras,Intelbras,112,2100.0,235200.0,2025-04-11,2025-10-22,267,Excesso,São Paulo,SP
+222,HP LaserJet,Impressoras,Cisco,111,2100.0,233100.0,2026-04-08,2026-11-21,-128,Excesso,Curitiba,PR
+146,HP LaserJet,Impressoras,Epson,109,2100.0,228900.0,2025-04-28,2025-09-14,305,Excesso,Curitiba,PR
+111,Monitor LG 27,Monitor,Intelbras,160,1400.0,224000.0,2025-06-06,2025-08-06,344,Excesso,Rio de Janeiro,RJ
+85,Epson EcoTank,Impressoras,TP-Link,120,1850.0,222000.0,2026-03-29,2026-07-20,-4,Excesso,Curitiba,PR
+124,Roteador MikroTik,Infraestrutura,TP-Link,226,980.0,221480.0,2025-10-10,2026-03-01,137,Excesso,Fortaleza,CE
+13,Monitor Samsung Odyssey,Monitor,TP-Link,69,3200.0,220800.0,2025-03-15,2025-08-17,333,Normal,Rio de Janeiro,RJ
+51,HP LaserJet,Impressoras,Apple,104,2100.0,218400.0,2025-05-03,2025-12-30,198,Excesso,Goiânia,GO
+63,Monitor Samsung Odyssey,Monitor,TP-Link,68,3200.0,217600.0,2025-06-15,2025-12-21,207,Normal,Brasília,DF
+45,SSD Samsung 990 Pro,Armazenamento,HP,222,980.0,217560.0,2026-02-15,2026-10-04,-80,Excesso,Fortaleza,CE
+150,Nobreak Intelbras,Infraestrutura,Logitech,228,950.0,216600.0,2026-03-19,2026-09-23,-69,Excesso,Salvador,BA
+171,SSD Samsung 990 Pro,Armazenamento,Seagate,220,980.0,215600.0,2026-02-25,2026-03-08,130,Excesso,Salvador,BA
+230,SSD Samsung 990 Pro,Armazenamento,Kingston,217,980.0,212660.0,2025-04-21,2025-07-19,362,Excesso,Porto Alegre,RS
+68,Switch TP-Link,Infraestrutura,MikroTik,250,850.0,212500.0,2025-06-08,2026-01-30,167,Excesso,Curitiba,PR
+243,Monitor Dell UltraSharp,Monitor,Intelbras,75,2800.0,210000.0,2025-12-02,2026-01-01,196,Normal,Fortaleza,CE
+71,HP LaserJet,Impressoras,Apple,98,2100.0,205800.0,2025-02-09,2025-09-16,303,Normal,Brasília,DF
+57,Monitor Dell UltraSharp,Monitor,Seagate,73,2800.0,204400.0,2025-06-11,2025-10-01,288,Normal,Porto Alegre,RS
+139,SSD Samsung 990 Pro,Armazenamento,Ubiquiti,199,980.0,195020.0,2026-06-20,2026-09-25,-71,Excesso,Brasília,DF
+204,Roteador MikroTik,Infraestrutura,Epson,187,980.0,183260.0,2025-06-08,2026-01-20,177,Excesso,Belo Horizonte,MG
+79,Roteador MikroTik,Infraestrutura,Lenovo,185,980.0,181300.0,2025-07-21,2025-10-22,267,Excesso,Belo Horizonte,MG
+21,Notebook Dell Inspiron,Notebook,Logitech,40,4500.0,180000.0,2025-06-13,2026-01-01,196,Normal,Belo Horizonte,MG
+217,Nobreak Intelbras,Infraestrutura,Epson,187,950.0,177650.0,2026-06-18,2026-09-03,-49,Excesso,Brasília,DF
+56,Switch Cisco 24 Portas,Infraestrutura,Ubiquiti,34,5200.0,176800.0,2025-12-24,2026-08-06,-21,Normal,São Paulo,SP
+99,Monitor Samsung Odyssey,Monitor,Kingston,55,3200.0,176000.0,2025-03-07,2025-06-21,390,Normal,Belo Horizonte,MG
+137,Roteador MikroTik,Infraestrutura,Western Digital,176,980.0,172480.0,2025-02-24,2025-04-03,469,Excesso,Rio de Janeiro,RJ
+210,Monitor Samsung Odyssey,Monitor,Apple,53,3200.0,169600.0,2025-03-12,2025-10-10,279,Normal,Porto Alegre,RS
+86,SSD Samsung 990 Pro,Armazenamento,Epson,169,980.0,165620.0,2025-03-28,2025-06-08,403,Excesso,Porto Alegre,RS
+132,Monitor Dell UltraSharp,Monitor,Dell,59,2800.0,165200.0,2026-01-05,2026-02-19,147,Normal,Recife,PE
+92,Monitor LG 27,Monitor,Epson,117,1400.0,163800.0,2025-05-17,2025-12-08,220,Excesso,Brasília,DF
+32,Teclado HyperX Alloy,Periféricos,Western Digital,247,650.0,160550.0,2025-08-05,2026-03-30,108,Excesso,Porto Alegre,RS
+43,Monitor LG 27,Monitor,MikroTik,114,1400.0,159600.0,2025-04-11,2025-04-23,449,Excesso,Porto Alegre,RS
+176,Teclado HyperX Alloy,Periféricos,MikroTik,245,650.0,159250.0,2025-11-21,2026-04-30,77,Excesso,Brasília,DF
+105,SSD Samsung 990 Pro,Armazenamento,Logitech,160,980.0,156800.0,2026-07-01,2026-07-07,9,Excesso,Belo Horizonte,MG
+177,Nobreak Intelbras,Infraestrutura,Apple,159,950.0,151050.0,2025-03-12,2025-05-11,431,Excesso,Recife,PE
+193,Teclado Logitech MX Keys,Periféricos,HP,192,780.0,149760.0,2026-03-02,2026-04-15,92,Excesso,Curitiba,PR
+133,HP LaserJet,Impressoras,TP-Link,71,2100.0,149100.0,2025-02-16,2025-10-23,266,Normal,Fortaleza,CE
+102,Teclado HyperX Alloy,Periféricos,Western Digital,219,650.0,142350.0,2026-03-06,2026-07-21,-5,Excesso,Porto Alegre,RS
+96,Switch TP-Link,Infraestrutura,Lenovo,161,850.0,136850.0,2025-09-02,2025-11-11,247,Excesso,Brasília,DF
+48,Roteador MikroTik,Infraestrutura,Dell,139,980.0,136220.0,2025-03-04,2025-09-11,308,Excesso,Salvador,BA
+173,Access Point Ubiquiti,Infraestrutura,Lenovo,85,1600.0,136000.0,2025-04-13,2025-11-22,236,Normal,Brasília,DF
+227,Access Point Ubiquiti,Infraestrutura,MikroTik,85,1600.0,136000.0,2025-05-06,2025-08-19,331,Normal,Salvador,BA
+182,Switch TP-Link,Infraestrutura,HP,159,850.0,135150.0,2025-09-04,2026-01-09,188,Excesso,Goiânia,GO
+155,Teclado Logitech MX Keys,Periféricos,Kingston,172,780.0,134160.0,2025-04-18,2025-11-23,235,Excesso,Rio de Janeiro,RJ
+70,Teclado HyperX Alloy,Periféricos,Western Digital,206,650.0,133900.0,2025-09-12,2025-11-19,239,Excesso,Rio de Janeiro,RJ
+81,Teclado Logitech MX Keys,Periféricos,Seagate,171,780.0,133380.0,2026-02-23,2026-05-17,60,Excesso,Belo Horizonte,MG
+162,Monitor Samsung Odyssey,Monitor,TP-Link,41,3200.0,131200.0,2025-11-15,2026-04-05,102,Normal,Fortaleza,CE
+74,Teclado Logitech MX Keys,Periféricos,Kingston,165,780.0,128700.0,2026-06-06,2026-09-16,-62,Excesso,Porto Alegre,RS
+181,Switch TP-Link,Infraestrutura,Lenovo,145,850.0,123250.0,2025-07-04,2025-08-16,334,Excesso,Rio de Janeiro,RJ
+60,Teclado Logitech MX Keys,Periféricos,Apple,155,780.0,120900.0,2025-08-04,2026-02-03,163,Excesso,Salvador,BA
+138,Switch Cisco 24 Portas,Infraestrutura,Western Digital,22,5200.0,114400.0,2025-09-12,2025-10-12,277,Normal,Porto Alegre,RS
+11,Mouse Logitech MX Master,Periféricos,Cisco,219,520.0,113880.0,2025-08-27,2026-04-05,102,Excesso,São Paulo,SP
+97,Epson EcoTank,Impressoras,Ubiquiti,61,1850.0,112850.0,2025-10-06,2025-12-30,198,Normal,Salvador,BA
+153,Roteador MikroTik,Infraestrutura,Cisco,114,980.0,111720.0,2025-10-12,2025-11-27,231,Excesso,Goiânia,GO
+119,SSD Samsung 990 Pro,Armazenamento,Epson,112,980.0,109760.0,2025-06-30,2026-01-03,194,Excesso,Porto Alegre,RS
+19,Access Point Ubiquiti,Infraestrutura,Cisco,68,1600.0,108800.0,2026-03-15,2026-10-30,-106,Normal,Goiânia,GO
+3,Notebook Dell Inspiron,Notebook,Logitech,24,4500.0,108000.0,2025-08-12,2025-10-10,279,Normal,Porto Alegre,RS
+12,Teclado HyperX Alloy,Periféricos,Kingston,163,650.0,105950.0,2026-01-09,2026-02-19,147,Excesso,Salvador,BA
+206,Epson EcoTank,Impressoras,MikroTik,56,1850.0,103600.0,2026-03-31,2026-07-22,-6,Normal,Curitiba,PR
+114,MacBook Pro M4,Notebook,Cisco,7,14500.0,101500.0,2025-11-16,2026-04-12,95,Crítico,Belo Horizonte,MG
+167,HD Seagate 2TB,Armazenamento,Samsung,240,420.0,100800.0,2026-06-04,2026-08-11,-26,Excesso,Fortaleza,CE
+8,Mouse Logitech MX Master,Periféricos,Ubiquiti,187,520.0,97240.0,2026-04-16,2026-08-31,-46,Excesso,São Paulo,SP
+247,Teclado HyperX Alloy,Periféricos,Samsung,147,650.0,95550.0,2026-02-19,2026-08-19,-34,Excesso,Belo Horizonte,MG
+78,Mouse Logitech MX Master,Periféricos,Ubiquiti,182,520.0,94640.0,2026-03-23,2026-03-23,115,Excesso,Porto Alegre,RS
+170,HD Seagate 2TB,Armazenamento,Logitech,223,420.0,93660.0,2025-07-13,2026-01-07,190,Excesso,Curitiba,PR
+140,HD Seagate 2TB,Armazenamento,Logitech,221,420.0,92820.0,2026-03-16,2026-06-02,44,Excesso,Goiânia,GO
+207,Mouse Logitech MX Master,Periféricos,Dell,176,520.0,91520.0,2026-01-12,2026-05-31,46,Excesso,Salvador,BA
+100,Switch TP-Link,Infraestrutura,Cisco,107,850.0,90950.0,2025-03-05,2025-04-26,446,Excesso,Belo Horizonte,MG
+123,SSD Samsung 990 Pro,Armazenamento,Ubiquiti,91,980.0,89180.0,2025-09-22,2025-12-18,210,Normal,Recife,PE
+58,Mouse Logitech MX Master,Periféricos,Ubiquiti,171,520.0,88920.0,2025-11-03,2026-06-29,17,Excesso,São Paulo,SP
+14,HP LaserJet,Impressoras,Ubiquiti,42,2100.0,88200.0,2026-04-19,2026-07-25,-9,Normal,Recife,PE
+148,Teclado Logitech MX Keys,Periféricos,Seagate,113,780.0,88140.0,2025-05-08,2025-09-04,315,Excesso,Recife,PE
+125,Monitor LG 27,Monitor,Western Digital,62,1400.0,86800.0,2026-02-21,2026-06-26,20,Normal,Porto Alegre,RS
+41,HD Seagate 2TB,Armazenamento,Apple,205,420.0,86100.0,2025-04-22,2025-06-24,387,Excesso,Curitiba,PR
+240,Nobreak Intelbras,Infraestrutura,Epson,89,950.0,84550.0,2026-03-17,2026-04-14,93,Normal,Recife,PE
+221,Teclado HyperX Alloy,Periféricos,MikroTik,130,650.0,84500.0,2026-03-17,2026-04-11,96,Excesso,São Paulo,SP
+59,Monitor Dell UltraSharp,Monitor,HP,30,2800.0,84000.0,2025-04-20,2025-10-27,262,Normal,Porto Alegre,RS
+244,Epson EcoTank,Impressoras,Seagate,45,1850.0,83250.0,2025-05-13,2025-08-18,332,Normal,Porto Alegre,RS
+135,Teclado HyperX Alloy,Periféricos,Dell,123,650.0,79950.0,2026-03-28,2026-06-23,23,Excesso,Rio de Janeiro,RJ
+17,Roteador MikroTik,Infraestrutura,Cisco,81,980.0,79380.0,2025-08-06,2026-01-20,177,Normal,Brasília,DF
+131,HD Seagate 2TB,Armazenamento,Lenovo,186,420.0,78120.0,2026-06-22,2026-11-21,-128,Excesso,Recife,PE
+120,Teclado HyperX Alloy,Periféricos,Samsung,120,650.0,78000.0,2026-03-23,2026-10-20,-96,Excesso,Goiânia,GO
+158,SSD Kingston 1TB,Armazenamento,Dell,169,450.0,76050.0,2026-07-10,2026-11-05,-112,Excesso,Belo Horizonte,MG
+169,Switch TP-Link,Infraestrutura,Cisco,89,850.0,75650.0,2025-12-07,2026-04-27,80,Normal,Porto Alegre,RS
+224,HD Seagate 2TB,Armazenamento,Epson,171,420.0,71820.0,2025-09-19,2025-12-23,205,Excesso,Rio de Janeiro,RJ
+201,HD Seagate 2TB,Armazenamento,Dell,167,420.0,70140.0,2026-02-23,2026-03-24,114,Excesso,Rio de Janeiro,RJ
+37,Mouse Logitech MX Master,Periféricos,Apple,132,520.0,68640.0,2025-09-01,2025-11-11,247,Excesso,Brasília,DF
+18,Epson EcoTank,Impressoras,Seagate,37,1850.0,68450.0,2025-09-29,2025-11-03,255,Normal,Curitiba,PR
+212,Nobreak Intelbras,Infraestrutura,Samsung,71,950.0,67450.0,2025-05-29,2025-07-01,380,Normal,Porto Alegre,RS
+192,SSD Kingston 1TB,Armazenamento,Lenovo,149,450.0,67050.0,2026-01-09,2026-07-15,1,Excesso,Rio de Janeiro,RJ
+223,Teclado HyperX Alloy,Periféricos,Kingston,103,650.0,66950.0,2026-03-02,2026-09-04,-50,Excesso,São Paulo,SP
+9,SSD Kingston 1TB,Armazenamento,Ubiquiti,142,450.0,63900.0,2025-10-28,2026-05-28,49,Excesso,Goiânia,GO
+144,Switch TP-Link,Infraestrutura,Seagate,75,850.0,63750.0,2025-02-03,2025-04-03,469,Normal,Recife,PE
+196,Mouse Logitech MX Master,Periféricos,MikroTik,120,520.0,62400.0,2025-03-19,2025-04-24,448,Excesso,Curitiba,PR
+198,Mouse Logitech MX Master,Periféricos,Logitech,117,520.0,60840.0,2026-01-13,2026-07-04,12,Excesso,Recife,PE
+161,Epson EcoTank,Impressoras,Western Digital,32,1850.0,59200.0,2025-01-30,2025-10-06,283,Normal,Goiânia,GO
+248,MacBook Air M3,Notebook,Intelbras,6,9500.0,57000.0,2025-11-29,2026-01-11,186,Crítico,Goiânia,GO
+216,HD Seagate 2TB,Armazenamento,Apple,132,420.0,55440.0,2025-04-22,2025-08-15,335,Excesso,Porto Alegre,RS
+149,HD Seagate 2TB,Armazenamento,Lenovo,129,420.0,54180.0,2026-07-07,2026-11-10,-117,Excesso,Brasília,DF
+24,Epson EcoTank,Impressoras,Intelbras,29,1850.0,53650.0,2025-10-28,2026-02-16,150,Normal,Rio de Janeiro,RJ
+186,HD Seagate 2TB,Armazenamento,MikroTik,117,420.0,49140.0,2025-11-06,2025-12-26,202,Excesso,Belo Horizonte,MG
+239,HD WD Blue 1TB,Armazenamento,Apple,156,310.0,48360.0,2026-03-29,2026-07-13,3,Excesso,Recife,PE
+77,Access Point Ubiquiti,Infraestrutura,Apple,30,1600.0,48000.0,2026-01-30,2026-09-17,-63,Normal,Goiânia,GO
+109,MacBook Air M3,Notebook,Apple,5,9500.0,47500.0,2026-07-07,2026-07-20,-4,Crítico,Salvador,BA
+129,Teclado Logitech MX Keys,Periféricos,Kingston,60,780.0,46800.0,2025-05-04,2025-11-04,254,Normal,Curitiba,PR
+128,HD Seagate 2TB,Armazenamento,Samsung,109,420.0,45780.0,2025-12-05,2026-03-05,133,Excesso,Brasília,DF
+91,SSD Samsung 990 Pro,Armazenamento,TP-Link,46,980.0,45080.0,2026-06-15,2026-10-11,-87,Normal,Fortaleza,CE
+46,SSD Kingston 1TB,Armazenamento,Samsung,100,450.0,45000.0,2025-09-29,2026-05-24,53,Normal,Brasília,DF
+87,Epson EcoTank,Impressoras,Apple,24,1850.0,44400.0,2025-08-29,2026-02-17,149,Normal,Recife,PE
+249,Epson EcoTank,Impressoras,Apple,23,1850.0,42550.0,2026-03-24,2026-10-26,-102,Normal,São Paulo,SP
+115,HP LaserJet,Impressoras,MikroTik,20,2100.0,42000.0,2025-09-06,2025-10-02,287,Normal,Recife,PE
+250,HD WD Blue 1TB,Armazenamento,Seagate,135,310.0,41850.0,2025-03-22,2025-07-01,380,Excesso,Recife,PE
+238,Monitor Samsung Odyssey,Monitor,Epson,13,3200.0,41600.0,2025-03-25,2025-06-02,409,Crítico,Brasília,DF
+143,Nobreak Intelbras,Infraestrutura,Seagate,41,950.0,38950.0,2025-01-03,2025-04-17,455,Normal,Brasília,DF
+121,Mouse Gamer Redragon,Periféricos,Apple,213,180.0,38340.0,2025-03-30,2025-06-09,402,Excesso,Brasília,DF
+90,SSD Samsung 990 Pro,Armazenamento,Western Digital,38,980.0,37240.0,2025-01-06,2025-08-22,328,Normal,São Paulo,SP
+40,HD WD Blue 1TB,Armazenamento,Dell,120,310.0,37200.0,2025-02-25,2025-08-16,334,Excesso,São Paulo,SP
+108,HD Seagate 2TB,Armazenamento,Samsung,87,420.0,36540.0,2026-01-24,2026-04-05,102,Normal,Belo Horizonte,MG
+175,HD Seagate 2TB,Armazenamento,MikroTik,87,420.0,36540.0,2026-02-12,2026-07-28,-12,Normal,São Paulo,SP
+157,SSD Kingston 1TB,Armazenamento,Western Digital,81,450.0,36450.0,2025-09-16,2025-12-07,221,Normal,São Paulo,SP
+236,HD WD Blue 1TB,Armazenamento,Samsung,117,310.0,36270.0,2025-12-16,2026-01-25,172,Excesso,Salvador,BA
+219,Epson EcoTank,Impressoras,HP,19,1850.0,35150.0,2025-03-24,2025-06-14,397,Crítico,Goiânia,GO
+98,Nobreak Intelbras,Infraestrutura,Seagate,36,950.0,34200.0,2025-06-04,2025-08-02,348,Normal,Belo Horizonte,MG
+117,Epson EcoTank,Impressoras,Dell,18,1850.0,33300.0,2026-06-03,2026-11-15,-122,Crítico,Salvador,BA
+10,Mouse Gamer Redragon,Periféricos,Western Digital,181,180.0,32580.0,2025-03-13,2025-03-24,479,Excesso,Curitiba,PR
+172,HD WD Blue 1TB,Armazenamento,HP,99,310.0,30690.0,2025-06-05,2025-10-09,280,Normal,Fortaleza,CE
+42,Switch TP-Link,Infraestrutura,Intelbras,36,850.0,30600.0,2026-03-09,2026-04-24,83,Normal,Recife,PE
+6,HD Seagate 2TB,Armazenamento,Lenovo,72,420.0,30240.0,2025-06-09,2025-08-03,347,Normal,Salvador,BA
+134,Mouse Gamer Redragon,Periféricos,Logitech,164,180.0,29520.0,2026-05-18,2026-06-13,33,Excesso,Fortaleza,CE
+191,Mouse Gamer Redragon,Periféricos,Samsung,161,180.0,28980.0,2025-04-10,2025-11-27,231,Excesso,Fortaleza,CE
+113,Mouse Gamer Redragon,Periféricos,Samsung,156,180.0,28080.0,2025-04-28,2025-11-13,245,Excesso,Rio de Janeiro,RJ
+187,SSD Kingston 1TB,Armazenamento,Logitech,61,450.0,27450.0,2026-01-26,2026-06-21,25,Normal,Salvador,BA
+122,HD WD Blue 1TB,Armazenamento,HP,87,310.0,26970.0,2025-01-30,2025-06-05,406,Normal,Salvador,BA
+34,Switch TP-Link,Infraestrutura,Kingston,31,850.0,26350.0,2025-09-11,2025-11-07,251,Normal,São Paulo,SP
+163,SSD Kingston 1TB,Armazenamento,Epson,58,450.0,26100.0,2025-04-27,2025-08-23,327,Normal,São Paulo,SP
+27,Mouse Gamer Redragon,Periféricos,Logitech,139,180.0,25020.0,2026-06-28,2027-02-18,-217,Excesso,Fortaleza,CE
+39,SSD Samsung 990 Pro,Armazenamento,Kingston,25,980.0,24500.0,2025-04-10,2025-09-25,294,Normal,Belo Horizonte,MG
+156,HD WD Blue 1TB,Armazenamento,Dell,74,310.0,22940.0,2026-02-15,2026-09-11,-57,Normal,Porto Alegre,RS
+54,Teclado HyperX Alloy,Periféricos,Ubiquiti,34,650.0,22100.0,2025-11-04,2026-03-01,137,Normal,Salvador,BA
+229,Teclado Logitech MX Keys,Periféricos,Epson,27,780.0,21060.0,2026-06-04,2026-07-28,-12,Normal,Rio de Janeiro,RJ
+95,HD WD Blue 1TB,Armazenamento,Western Digital,67,310.0,20770.0,2025-09-11,2026-04-14,93,Normal,Recife,PE
+208,HD Seagate 2TB,Armazenamento,Lenovo,49,420.0,20580.0,2025-05-06,2026-01-03,194,Normal,Brasília,DF
+165,HD WD Blue 1TB,Armazenamento,Cisco,63,310.0,19530.0,2026-04-13,2026-09-01,-47,Normal,Rio de Janeiro,RJ
+136,Teclado HyperX Alloy,Periféricos,Lenovo,30,650.0,19500.0,2025-03-08,2025-06-18,393,Normal,Brasília,DF
+127,Mouse Gamer Redragon,Periféricos,Kingston,104,180.0,18720.0,2025-09-07,2025-11-24,234,Excesso,Goiânia,GO
+52,Access Point Ubiquiti,Infraestrutura,Logitech,11,1600.0,17600.0,2025-03-25,2025-07-10,371,Crítico,Goiânia,GO
+1,HP LaserJet,Impressoras,HP,7,2100.0,14700.0,2025-10-09,2025-12-10,218,Crítico,Curitiba,PR
+107,SSD Samsung 990 Pro,Armazenamento,Apple,13,980.0,12740.0,2025-09-24,2025-12-30,198,Crítico,Salvador,BA
+151,Mouse Logitech MX Master,Periféricos,Logitech,24,520.0,12480.0,2025-08-23,2026-04-26,81,Normal,Goiânia,GO
+47,HD WD Blue 1TB,Armazenamento,Dell,40,310.0,12400.0,2025-07-14,2025-09-27,292,Normal,Curitiba,PR
+145,Teclado HyperX Alloy,Periféricos,Western Digital,19,650.0,12350.0,2025-08-28,2026-04-21,86,Crítico,Recife,PE
+199,HD Seagate 2TB,Armazenamento,Logitech,28,420.0,11760.0,2025-08-28,2025-12-26,202,Normal,Fortaleza,CE
+225,SSD Kingston 1TB,Armazenamento,Lenovo,24,450.0,10800.0,2025-03-29,2025-04-21,451,Normal,Belo Horizonte,MG
+88,Monitor LG 27,Monitor,Logitech,7,1400.0,9800.0,2025-02-17,2025-04-20,452,Crítico,Brasília,DF
+82,Mouse Gamer Redragon,Periféricos,Epson,50,180.0,9000.0,2026-03-07,2026-08-24,-39,Normal,Belo Horizonte,MG
+118,HD WD Blue 1TB,Armazenamento,Epson,28,310.0,8680.0,2026-03-20,2026-11-20,-127,Normal,Salvador,BA
+106,Roteador MikroTik,Infraestrutura,HP,7,980.0,6860.0,2025-03-27,2025-09-07,312,Crítico,Belo Horizonte,MG
+20,Mouse Gamer Redragon,Periféricos,Western Digital,36,180.0,6480.0,2026-06-06,2026-10-10,-86,Normal,São Paulo,SP
+101,Roteador MikroTik,Infraestrutura,Kingston,6,980.0,5880.0,2026-01-25,2026-05-27,50,Crítico,Fortaleza,CE
+188,Teclado Logitech MX Keys,Periféricos,Logitech,6,780.0,4680.0,2026-02-10,2026-04-21,86,Crítico,Fortaleza,CE
+174,Switch TP-Link,Infraestrutura,Lenovo,4,850.0,3400.0,2025-05-28,2025-09-09,310,Crítico,Rio de Janeiro,RJ
+28,Teclado HyperX Alloy,Periféricos,Ubiquiti,5,650.0,3250.0,2025-04-25,2025-12-18,210,Crítico,Salvador,BA
+29,Mouse Gamer Redragon,Periféricos,Lenovo,15,180.0,2700.0,2025-09-04,2026-04-16,91,Crítico,Goiânia,GO
+242,Nobreak Intelbras,Infraestrutura,Western Digital,2,950.0,1900.0,2025-07-29,2025-10-14,275,Crítico,Curitiba,PR
